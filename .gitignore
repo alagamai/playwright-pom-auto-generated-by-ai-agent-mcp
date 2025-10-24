@@ -1,0 +1,6 @@
+node_modules/
+playwright-report/
+playwright-report.zip
+npm-debug.log
+dist/
+.vscode/

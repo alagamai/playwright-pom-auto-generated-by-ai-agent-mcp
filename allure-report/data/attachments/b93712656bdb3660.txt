@@ -1,0 +1,119 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - heading "Employee Details" [level=1] [ref=e6]
+          - paragraph [ref=e7]: Add a new employee with validation. Below is a list of all employees.
+        - button "Delete all employees" [ref=e8]: Delete All
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - generic [ref=e12]: First Name
+          - textbox "First Name" [active] [ref=e13]:
+            - /placeholder: John
+            - text: auto-igwirt
+        - generic [ref=e14]:
+          - generic [ref=e15]: Last Name
+          - textbox "Last Name" [ref=e16]:
+            - /placeholder: Doe
+            - text: jnmons@example.com
+        - generic [ref=e17]:
+          - generic [ref=e18]: Age
+          - combobox "Age" [ref=e19]:
+            - option "Select age" [disabled]
+            - option "21"
+            - option "22"
+            - option "23"
+            - option "24"
+            - option "25" [selected]
+            - option "26"
+            - option "27"
+            - option "28"
+            - option "29"
+            - option "30"
+            - option "31"
+            - option "32"
+            - option "33"
+            - option "34"
+            - option "35"
+            - option "36"
+            - option "37"
+            - option "38"
+            - option "39"
+            - option "40"
+            - option "41"
+            - option "42"
+            - option "43"
+            - option "44"
+            - option "45"
+            - option "46"
+            - option "47"
+            - option "48"
+            - option "49"
+            - option "50"
+            - option "51"
+            - option "52"
+            - option "53"
+            - option "54"
+            - option "55"
+            - option "56"
+            - option "57"
+            - option "58"
+            - option "59"
+            - option "60"
+        - generic [ref=e20]:
+          - generic [ref=e21]: Date of Birth
+          - textbox "Date of Birth" [ref=e22]: 2000-10-22
+        - generic [ref=e23]:
+          - generic [ref=e24]: Job Role
+          - combobox "Job Role" [ref=e25]:
+            - option "Select role" [disabled]
+            - option "Developer" [selected]
+            - option "Tester"
+            - option "Manager"
+            - option "Designer"
+            - option "Analyst"
+            - option "HR"
+            - option "Sales"
+            - option "Admin"
+            - option "Support"
+            - option "Intern"
+        - generic [ref=e26]:
+          - generic [ref=e27]: Gender
+          - radiogroup "Gender" [ref=e28]:
+            - generic [ref=e29]:
+              - radio "Gender Male" [checked] [ref=e30]
+              - generic [ref=e31]: Male
+            - generic [ref=e32]:
+              - radio "Gender Female" [ref=e33]
+              - generic [ref=e34]: Female
+            - generic [ref=e35]:
+              - radio "Gender Other" [ref=e36]
+              - generic [ref=e37]: Other
+        - generic [ref=e38]:
+          - generic [ref=e39]: Joining Date
+          - textbox "Joining Date" [ref=e40]: 2025-10-23
+        - generic [ref=e41]:
+          - generic [ref=e42]: Salary
+          - spinbutton "Salary" [ref=e43]: "50000"
+        - button "Submit employee form" [ref=e45]: Submit
+      - table [ref=e48]:
+        - rowgroup [ref=e49]:
+          - row "First Name Last Name Age DOB Job Role Gender Joining Date Salary Actions" [ref=e50]:
+            - cell "First Name" [ref=e51]
+            - cell "Last Name" [ref=e52]
+            - cell "Age" [ref=e53]
+            - cell "DOB" [ref=e54]
+            - cell "Job Role" [ref=e55]
+            - cell "Gender" [ref=e56]
+            - cell "Joining Date" [ref=e57]
+            - cell "Salary" [ref=e58]
+            - cell "Actions" [ref=e59]
+        - rowgroup [ref=e60]:
+          - row "No employees yet." [ref=e61]:
+            - cell "No employees yet." [ref=e62]
+  - alert [ref=e63]
+```
